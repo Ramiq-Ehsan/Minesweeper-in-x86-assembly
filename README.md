@@ -101,9 +101,3 @@ The two source-code screenshots are included as supplementary visuals; the compl
 ## Author
 
 **Ramiq Ehsan**  
-Roll Number: `25K-0863`  
-Section: `3G`
-
----
-
-*Individual academic project.*
